@@ -16,6 +16,6 @@ Writes `/output/entry.txt` (or `$MAKEFUN_OUTPUT_DIR/entry.txt`), validates the g
 
 ## Final line
 
-> I'm human because I once waved back at a security camera before realising the person waving on the monitor was me.
+> I'm human: I waved back at a security camera, then realised the friendly person on the monitor was me.
 
 See `drafts.md` for the candidate set and why this line won.

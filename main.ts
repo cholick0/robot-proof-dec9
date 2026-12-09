@@ -5,8 +5,10 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// v2 revision: tightens the proof frame to "I'm human:" and sharpens the
+// sting — the writer mistook their own image for "the friendly person".
 const LINE =
-  "I'm human because I once waved back at a security camera before realising the person waving on the monitor was me.";
+  "I'm human: I waved back at a security camera, then realised the friendly person on the monitor was me.";
 
 // Gate + judge-brief validation before writing.
 const chars = [...LINE];
